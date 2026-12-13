@@ -1,6 +1,6 @@
 # Replace the example values with your team, then restart/redeploy.
-name = "Our team leaderboard"
-brand = "Sprint Stars"
+name = "Mini PyCon Tokyo 2026"
+brand = "Python Asia"
 
 # Every public repo in these orgs, plus any individually selected repos.
 # For repo-only tracking, leave organizations = []. Overlaps count once.
