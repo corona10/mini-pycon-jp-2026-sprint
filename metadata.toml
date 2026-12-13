@@ -4,14 +4,13 @@ brand = "Sprint Stars"
 
 # Every public repo in these orgs, plus any individually selected repos.
 # For repo-only tracking, leave organizations = []. Overlaps count once.
-organizations = ["your-org"]
-repositories = [] # e.g. ["another-org/shared-project"]
+organizations = ["python", "psf"]
+repositories = ["python/cpython", "psf/pyperf"] # e.g. ["another-org/shared-project"]
 
 # GitHub usernames, not email addresses. Only these people earn points.
 # Strings and tables can be mixed; tables optionally set display names.
 contributors = [
-  "alice",
-  { login = "bob", name = "Bob Example" },
+  { login = "corona10", name = "Donghee Na" },
 ]
 
 refresh_minutes = 20
