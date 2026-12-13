@@ -11,6 +11,11 @@ repositories = ["python/cpython", "psf/pyperf"] # e.g. ["another-org/shared-proj
 # Strings and tables can be mixed; tables optionally set display names.
 contributors = [
   { login = "corona10", name = "Donghee Na" },
+  "shimizukawa",
+  "nishimotz",
+  "naka520",
+  "enumura1",
+  "jrfk"
 ]
 
 refresh_minutes = 20
